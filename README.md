@@ -16,7 +16,3 @@ Python, TensorFlow/Keras, Annoy, NumPy, pandas, Matplotlib, tqdm.
 ## Running
 
 Not runnable as committed: the dataset, the saved model and `nn10000.csv` are not in the repository, `preprocessing.py` refers to `keras` without importing it, and the helper that creates the model in `main.py` uses `ssl` without importing it.
-
-## Licence
-
-[MIT](LICENSE)
